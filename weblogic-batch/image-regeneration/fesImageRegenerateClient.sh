@@ -26,6 +26,7 @@ scriptLogFile=${transactionIdsFile}.log
 
 source /apps/oracle/scripts/logging_functions
 
+cd /apps/oracle/image-regeneration
 ./image-regeneration.sh fes_image_regen ${transactionIdsFile} >  ${scriptLogFile} 2>&1
 status=$?
 
